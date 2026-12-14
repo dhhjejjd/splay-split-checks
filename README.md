@@ -62,3 +62,7 @@ assistant formalization.
 ## Repeated exits
 
 [Repeated exits and delayed visits](returns.md) gives the exact single-key maximum and a linear budget for short delays measured in the split recursion tree.
+
+## Common next visits
+
+[Two-target contraction](gap.md) bounds repeated co-occurrences with interior targets and gives a logarithmic example.
