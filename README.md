@@ -82,3 +82,7 @@ assistant formalization.
 ## Simultaneous expiry
 
 [Disjoint deletion paths](expiry.md) bounds the second moment of expiry counts and gives an unbounded single-deletion example.
+
+## Shared weights
+
+[An exact obstruction](weights.md) computes the optimal cost of covering expiry paths with several independent weight systems on a family of endpoint histories.
