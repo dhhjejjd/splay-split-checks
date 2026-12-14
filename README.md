@@ -102,3 +102,7 @@ assistant formalization.
 ## Interval certificates
 
 [Deletion and packing](dual.md) gives an integer dual for fixed cuts and constructs unbounded minimal conflicts.
+
+## Chronological matching
+
+[Matching and local visits](witness.md) bounds the interval deletion number via earlier splits and identifies a limitation of per-interval counting.
