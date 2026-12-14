@@ -122,3 +122,7 @@ assistant formalization.
 ## First visits across widths
 
 [A shared linear budget](sharing.md) isolates two remaining counts and gives a family with unbounded sparse exceptions in one row.
+
+## Single-trigger extremizers
+
+[One-sided multiplicity](trigger.md) gives a sharp bound for asymmetric records with one trigger, including fixed raised thresholds.
