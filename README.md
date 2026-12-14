@@ -50,3 +50,7 @@ assistant formalization.
 ## Subtree sizes
 
 [Sharp potential range for size information](sizes.md) proves an order N log N bound for unordered shape potentials and additive ordered child-size potentials.
+
+## Direction changes across splits
+
+[Charging turns](turns.md) bounds total rotations in terms of double steps with specified large side subtrees at any fixed size threshold.
