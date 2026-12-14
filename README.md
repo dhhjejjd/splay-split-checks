@@ -158,3 +158,7 @@ assistant formalization.
 ## Inherited external guards
 
 [External guards](boundary.md) remove the extra inverse-Ackermann factor in the proposed bound, giving O(n 2^alpha(n)) rotations. Linearity remains open here.
+
+## Branching in ordinary refinements
+
+[Branching order](branching.md) gives a binomial bound for selected row entries and a sharp single-row construction.
