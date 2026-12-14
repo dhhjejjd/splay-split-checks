@@ -150,3 +150,7 @@ assistant formalization.
 ## Recursive distance bands
 
 [An inverse-Ackermann bound](bands.md) proposes n times 2^O(alpha(n)) total rotations for all full bottom-up split histories. The linear conjecture remains open here.
+
+## Shared far guards
+
+[Reusing the far guard](fringe.md) proposes O(n (1+alpha(n)) 2^alpha(n)) rotations by separating the two boundary recurrences.
