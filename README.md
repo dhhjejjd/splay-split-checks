@@ -138,3 +138,7 @@ assistant formalization.
 ## Nine upper keys
 
 [Linear cuts and sparse pieces](jumps.md) bounds disjoint nine-key patterns across all scales without assuming boundary margins.
+
+## Local rank compression
+
+[Packing in fragment ranks](dynamics.md) extends the stronger cutoff to arbitrary subsequences and gives a bound in terms of distinct keys and omissions.
