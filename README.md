@@ -154,3 +154,7 @@ assistant formalization.
 ## Shared far guards
 
 [Reusing the far guard](fringe.md) proposes O(n (1+alpha(n)) 2^alpha(n)) rotations by separating the two boundary recurrences.
+
+## Inherited external guards
+
+[External guards](boundary.md) remove the extra inverse-Ackermann factor in the proposed bound, giving O(n 2^alpha(n)) rotations. Linearity remains open here.
