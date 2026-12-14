@@ -94,3 +94,7 @@ assistant formalization.
 ## Changing key cuts
 
 [The union potential](union.md) pays once for shared gap paths and bounds visits across regions by initial-run transitions and newly covered nodes.
+
+## Optimal cut schedules
+
+[Changing versus fixed cuts](policy.md) gives exact offline algorithms and a family separating the two minimum scores.
