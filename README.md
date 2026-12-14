@@ -98,3 +98,7 @@ assistant formalization.
 ## Optimal cut schedules
 
 [Changing versus fixed cuts](policy.md) gives exact offline algorithms and a family separating the two minimum scores.
+
+## Interval certificates
+
+[Deletion and packing](dual.md) gives an integer dual for fixed cuts and constructs unbounded minimal conflicts.
