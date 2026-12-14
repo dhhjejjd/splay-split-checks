@@ -86,3 +86,7 @@ assistant formalization.
 ## Shared weights
 
 [An exact obstruction](weights.md) computes the optimal cost of covering expiry paths with several independent weight systems on a family of endpoint histories.
+
+## Key cuts
+
+[The gap path lemma](cut.md) bounds visits across a fixed cut and sums the resulting inequalities over all gaps.
