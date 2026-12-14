@@ -42,3 +42,7 @@ Run `python -I check.py` in this directory using Python 3.10 or later.
 The computation checks all rows from 2 to 12. The empty tree and
 singleton cost zero. This is exhaustive computation, without proof
 assistant formalization.
+
+## Limits of local potentials
+
+[Descendant shapes and split potentials](local.md) gives a quadratic range obstruction for every fixed observation depth, even for nonlinear functions of all recorded shapes.
