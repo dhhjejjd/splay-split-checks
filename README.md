@@ -78,3 +78,7 @@ assistant formalization.
 ## Edge lifetimes
 
 [A forest at every cut](live.md) proves a temporal exclusion for changes of both neighbors and isolates the remaining count across cuts.
+
+## Simultaneous expiry
+
+[Disjoint deletion paths](expiry.md) bounds the second moment of expiry counts and gives an unbounded single-deletion example.
