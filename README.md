@@ -70,3 +70,7 @@ assistant formalization.
 ## Global counting across rows
 
 [Repeated neighbors and absorbed separators](links.md) bounds total row length using distinct adjacent pairs or two downward paths in the deletion tree.
+
+## Adjacency graph
+
+[Incomparable targets](graph.md) gives two forests and three noncrossing layers, leaving a restricted comparable-edge count.
