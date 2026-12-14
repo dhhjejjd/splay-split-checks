@@ -114,3 +114,7 @@ assistant formalization.
 ## Total rotation bound
 
 [Counting all initial-run visits by first deletions of blocks](multi.md) gives a proposed O(n log log n) bound for arbitrary full split histories. The linear conjecture remains open here.
+
+## Across partition levels
+
+[An iterated-logarithm bound](level.md) proposes O(n (1 + log* n)) total rotations using distances from output component boundaries. A linear bound remains open here.
