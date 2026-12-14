@@ -110,3 +110,7 @@ assistant formalization.
 ## Occupied distance scales
 
 [Two guards and repeated scales](scales.md) bounds the number of source-scale pairs and excludes the full powers-of-two matching pattern.
+
+## Total rotation bound
+
+[Counting all initial-run visits by first deletions of blocks](multi.md) gives a proposed O(n log log n) bound for arbitrary full split histories. The linear conjecture remains open here.
