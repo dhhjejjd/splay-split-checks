@@ -130,3 +130,7 @@ assistant formalization.
 ## Common asymmetric targets
 
 [Complete bipartite patterns](biclique.md) gives matching bounds on the number of keys needed for r sources to share t asymmetric targets.
+
+## Changing witnesses
+
+[A linear bound with mixed guards](overlap.md) sums over all widths and restricts the remaining asymmetric records.
