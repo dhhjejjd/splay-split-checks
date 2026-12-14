@@ -90,3 +90,7 @@ assistant formalization.
 ## Key cuts
 
 [The gap path lemma](cut.md) bounds visits across a fixed cut and sums the resulting inequalities over all gaps.
+
+## Changing key cuts
+
+[The union potential](union.md) pays once for shared gap paths and bounds visits across regions by initial-run transitions and newly covered nodes.
