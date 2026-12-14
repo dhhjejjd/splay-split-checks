@@ -1,5 +1,7 @@
 # A finite separation for bottom-up splay splits
 
+**Status.** The [upstream Lean results and their consequences](density.md) give linear total rotations and hence a linear bound for the interval deletion number H. Earlier estimates below are historical. The finite separation remains valid.
+
 Consider the split operation discussed in the [literature on splaying](https://arxiv.org/abs/1511.03148).
 Splay a selected key to the root, delete it, and keep the two resulting
 trees separate. Count individual rotations. Use bottom-up double steps
@@ -113,11 +115,11 @@ assistant formalization.
 
 ## Total rotation bound
 
-[Counting all initial-run visits by first deletions of blocks](multi.md) gives a proposed O(n log log n) bound for arbitrary full split histories. The linear conjecture remains open here.
+[Counting all initial-run visits by first deletions of blocks](multi.md) gives a proposed O(n log log n) bound for arbitrary full split histories.
 
 ## Across partition levels
 
-[An iterated-logarithm bound](level.md) proposes O(n (1 + log* n)) total rotations using distances from output component boundaries. A linear bound remains open here.
+[An iterated-logarithm bound](level.md) proposes O(n (1 + log* n)) total rotations using distances from output component boundaries.
 
 ## First visits across widths
 
@@ -149,7 +151,7 @@ assistant formalization.
 
 ## Recursive distance bands
 
-[An inverse-Ackermann bound](bands.md) proposes n times 2^O(alpha(n)) total rotations for all full bottom-up split histories. The linear conjecture remains open here.
+[An inverse-Ackermann bound](bands.md) proposes n times 2^O(alpha(n)) total rotations for all full bottom-up split histories.
 
 ## Shared far guards
 
@@ -157,7 +159,7 @@ assistant formalization.
 
 ## Inherited external guards
 
-[External guards](boundary.md) remove the extra inverse-Ackermann factor in the proposed bound, giving O(n 2^alpha(n)) rotations. Linearity remains open here.
+[External guards](boundary.md) remove the extra inverse-Ackermann factor in the proposed bound, giving O(n 2^alpha(n)) rotations.
 
 ## Branching in ordinary refinements
 
