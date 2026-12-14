@@ -1,1 +1,44 @@
-# splay-split-checks
+# A finite separation for bottom-up splay splits
+
+Consider the split operation discussed in the [literature on splaying](https://arxiv.org/abs/1511.03148).
+Splay a selected key to the root, delete it, and keep the two resulting
+trees separate. Count individual rotations. Use bottom-up double steps
+while a grandparent exists, then a single step if needed.
+
+Let F(n) maximize the cost of deleting all keys over all initial binary
+search trees on n ordered keys and all split orders. Let E(n) impose
+the additional restriction that the selected key must be an endpoint
+of its current tree.
+
+**Finite claim.** The first strict gap occurs at n=9, where F=21 and
+E=20. Another occurs at n=12, where F=32 and E=31. This rules out
+using exact equality of the two maxima as a general reduction.
+It does not decide whether either function is linear, or address
+deque operations with insertions. No priority claim is made.
+
+A witness for 21 has preorder 0 1 2 3 4 5 7 6 8 on keys 0 through 8.
+Split in order 8 7 6 1 0 2 3 5 4. The rotation counts are
+7 3 3 4 0 1 2 1 0.
+
+## Reproducible finite proof
+
+For either rule, assign zero to the empty tree. For every eligible
+node v take its depth plus the sum of the two values for its children
+after splaying. Maximize these alternatives. This recurrence is exact
+by induction on size. The first access pays one rotation per level,
+and the two remaining trees can be optimized independently because
+operations in one leave the other unchanged.
+
+Enumerate all shapes by inserting the maximum at each position on
+the right spine, moving the old subtree to its left. Removing the
+maximum and promoting its left subtree uniquely recovers the parent
+and insertion position. The checker verifies distinctness and the
+Catalan count, then evaluates the recurrence in increasing size.
+The table was produced separately by recursive root enumeration and
+explicit rotations. Columns give size, number of shapes, F, E and the
+number of shapes on which the two per-tree optima differ.
+
+Run `python -I check.py` in this directory using Python 3.10 or later.
+The computation checks all rows from 2 to 12. The empty tree and
+singleton cost zero. This is exhaustive computation, without proof
+assistant formalization.
