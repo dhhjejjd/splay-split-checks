@@ -74,3 +74,7 @@ assistant formalization.
 ## Adjacency graph
 
 [Incomparable targets](graph.md) gives two forests and three noncrossing layers, leaving a restricted comparable-edge count.
+
+## Edge lifetimes
+
+[A forest at every cut](live.md) proves a temporal exclusion for changes of both neighbors and isolates the remaining count across cuts.
