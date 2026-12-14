@@ -54,3 +54,7 @@ assistant formalization.
 ## Direction changes across splits
 
 [Charging turns](turns.md) bounds total rotations in terms of double steps with specified large side subtrees at any fixed size threshold.
+
+## Initial straight runs
+
+[Exterior accounting](rim.md) bounds all split rotations by twice the total initial straight-run length plus linear overhead, and filters the residual pairs by side size.
