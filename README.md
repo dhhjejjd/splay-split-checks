@@ -118,3 +118,7 @@ assistant formalization.
 ## Across partition levels
 
 [An iterated-logarithm bound](level.md) proposes O(n (1 + log* n)) total rotations using distances from output component boundaries. A linear bound remains open here.
+
+## First visits across widths
+
+[A shared linear budget](sharing.md) isolates two remaining counts and gives a family with unbounded sparse exceptions in one row.
