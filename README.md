@@ -66,3 +66,7 @@ assistant formalization.
 ## Common next visits
 
 [Two-target contraction](gap.md) bounds repeated co-occurrences with interior targets and gives a logarithmic example.
+
+## Global counting across rows
+
+[Repeated neighbors and absorbed separators](links.md) bounds total row length using distinct adjacent pairs or two downward paths in the deletion tree.
