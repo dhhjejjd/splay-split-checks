@@ -146,3 +146,7 @@ assistant formalization.
 ## Long visits
 
 [Full-path distance bounds](extraction.md) give linear cost beyond every fixed positive power of the number of keys.
+
+## Recursive distance bands
+
+[An inverse-Ackermann bound](bands.md) proposes n times 2^O(alpha(n)) total rotations for all full bottom-up split histories. The linear conjecture remains open here.
