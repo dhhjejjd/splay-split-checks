@@ -46,3 +46,7 @@ assistant formalization.
 ## Limits of local potentials
 
 [Descendant shapes and split potentials](local.md) gives a quadratic range obstruction for every fixed observation depth, even for nonlinear functions of all recorded shapes.
+
+## Subtree sizes
+
+[Sharp potential range for size information](sizes.md) proves an order N log N bound for unordered shape potentials and additive ordered child-size potentials.
