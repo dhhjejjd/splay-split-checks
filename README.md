@@ -106,3 +106,7 @@ assistant formalization.
 ## Chronological matching
 
 [Matching and local visits](witness.md) bounds the interval deletion number via earlier splits and identifies a limitation of per-interval counting.
+
+## Occupied distance scales
+
+[Two guards and repeated scales](scales.md) bounds the number of source-scale pairs and excludes the full powers-of-two matching pattern.
