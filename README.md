@@ -126,3 +126,7 @@ assistant formalization.
 ## Single-trigger extremizers
 
 [One-sided multiplicity](trigger.md) gives a sharp bound for asymmetric records with one trigger, including fixed raised thresholds.
+
+## Common asymmetric targets
+
+[Complete bipartite patterns](biclique.md) gives matching bounds on the number of keys needed for r sources to share t asymmetric targets.
