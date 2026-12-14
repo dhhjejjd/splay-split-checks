@@ -134,3 +134,7 @@ assistant formalization.
 ## Changing witnesses
 
 [A linear bound with mixed guards](overlap.md) sums over all widths and restricts the remaining asymmetric records.
+
+## Nine upper keys
+
+[Linear cuts and sparse pieces](jumps.md) bounds disjoint nine-key patterns across all scales without assuming boundary margins.
