@@ -58,3 +58,7 @@ assistant formalization.
 ## Initial straight runs
 
 [Exterior accounting](rim.md) bounds all split rotations by twice the total initial straight-run length plus linear overhead, and filters the residual pairs by side size.
+
+## Repeated exits
+
+[Repeated exits and delayed visits](returns.md) gives the exact single-key maximum and a linear budget for short delays measured in the split recursion tree.
